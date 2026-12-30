@@ -27,6 +27,7 @@ For Android 8 or newer.
   With Tap or Confirm, three small moons snooze 10, 20 or 30 minutes longer than that.
 - **Dismiss:** with a tap, a question, maths, or numbered tiles tapped in order, for when you must wake up.
 - **Groups:** switch several alarms off together, until you switch them on or until a date.
+- **Delete:** swipe an alarm left in the list, with Undo, or tap the bin at the top of the alarm.
 - Copy an alarm, set what new alarms start with, and back up your alarms to a file.
 
 ## Widgets
