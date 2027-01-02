@@ -9,7 +9,7 @@ For Android 8 or newer.
 <p>
   <img src="screenshots/alarms.png" width="260" alt="The list of alarms, in groups">
   <img src="screenshots/edit.png" width="260" alt="Editing an alarm">
-  <img src="screenshots/ring.png" width="260" alt="An alarm ringing: its name in a sunrise, and a big moon to tap for snooze">
+  <img src="screenshots/ring.png" width="260" alt="An alarm ringing: its name in big yellow letters, a round snooze button, and a button for 10 minutes more">
 </p>
 
 ## Always goes off
@@ -23,8 +23,8 @@ For Android 8 or newer.
 - Set a clock time, or a number of minutes from now.
 - One alarm can have several times a day, repeat on the days you pick, and stop after a number of days.
 - **Goes off** as a full-screen alarm or as a notification with sound.
-- **Snooze:** tap the big moon, with your choice of length and number of snoozes, or none at all.
-  With Tap or Confirm, three small moons snooze 10, 20 or 30 minutes longer than that.
+- **Snooze:** tap the big round button, with your choice of length and number of snoozes, or none at all.
+  With Tap or Confirm, each tap on +10 min makes the snooze 10 minutes longer, up to 2 hours.
 - **Dismiss:** with a tap, a question, maths, or numbered tiles tapped in order, for when you must wake up.
 - **Groups:** switch several alarms off together, until you switch them on or until a date.
 - **Delete:** hold an alarm in the list to select it, tap any others, then tap the bin at the top. Or tap
